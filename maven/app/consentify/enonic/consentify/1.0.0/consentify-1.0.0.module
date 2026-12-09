@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "app.consentify.enonic",
+    "module": "consentify",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "consentify-1.0.0.jar",
+          "url": "consentify-1.0.0.jar",
+          "size": 169205,
+          "sha512": "81cc6abeb2369546756145bf17d9696435a7bfa291724543d7e31c6c2e21a3e5f156c631894a1ef962749341083bf5dbc043d2216e342807e20bbad9c1cdaa67",
+          "sha256": "598e393fe09e7065837f3973d6545e97b966e42f351c0e0d644567bb8cd2d6c4",
+          "sha1": "59deda6292023bc0f4e644fde4993827230d34e9",
+          "md5": "805e04ae36bf864f7749e79b976f9d14"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-portal",
+          "version": {
+            "requires": "7.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "consentify-1.0.0.jar",
+          "url": "consentify-1.0.0.jar",
+          "size": 169205,
+          "sha512": "81cc6abeb2369546756145bf17d9696435a7bfa291724543d7e31c6c2e21a3e5f156c631894a1ef962749341083bf5dbc043d2216e342807e20bbad9c1cdaa67",
+          "sha256": "598e393fe09e7065837f3973d6545e97b966e42f351c0e0d644567bb8cd2d6c4",
+          "sha1": "59deda6292023bc0f4e644fde4993827230d34e9",
+          "md5": "805e04ae36bf864f7749e79b976f9d14"
+        }
+      ]
+    }
+  ]
+}

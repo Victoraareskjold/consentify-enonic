@@ -1,0 +1,9 @@
+kind: "CMS"
+form:
+  - type: "TextLine"
+    name: "publicToken"
+    label: "Public token"
+    helpText: "The public token of this site's domain. Copy it from the Consentify dashboard at https://www.consentify.app/dashboard?platform=enonic. A token belongs to one domain, so each site needs its own."
+    occurrences:
+      min: 0
+      max: 1

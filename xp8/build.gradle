@@ -1,0 +1,30 @@
+plugins {
+    id 'com.enonic.xp.app'
+    id 'maven-publish'
+}
+
+dependencies {
+    include xplibs.portal
+}
+
+repositories {
+    mavenCentral()
+    xp.enonicRepo()
+}
+
+// The processor logic is shared with the XP 7 build in ../xp7.
+sourceSets.main.resources.srcDir '../shared'
+
+publishing {
+    publications {
+        maven(MavenPublication) {
+            artifactId = projectName
+            from components.java
+        }
+    }
+    repositories {
+        // The Maven repository Enonic Market downloads from is the "maven"
+        // folder of this git repository, served by raw.githubusercontent.com.
+        maven { url = uri('../maven') }
+    }
+}

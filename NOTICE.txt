@@ -1,0 +1,14 @@
+Consentify for Enonic XP
+Copyright (c) 2026 Consentify
+
+This project is licensed under the MIT License. See LICENSE.txt.
+
+The application JAR bundles these libraries:
+
+    Enonic XP lib-portal, lib-content and lib-common (com.enonic.xp)
+    Apache License 2.0
+    https://github.com/enonic/xp/blob/master/LICENSE_AL.txt
+
+The JAR bundles no other third-party code. The script the app adds to a page
+is loaded from www.consentify.app by the visitor's browser and is not part of
+this project.

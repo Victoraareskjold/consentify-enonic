@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "app.consentify.enonic",
+    "module": "consentify",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "consentify-2.0.0.jar",
+          "url": "consentify-2.0.0.jar",
+          "size": 224098,
+          "sha512": "682816ff562b7250ab81d6441bb812ec0970482d5ec7a29545165f55c0cbceffe5b85655e607654c25fd81bbd3cd7498b9224d7733f53757f7af08e576d55517",
+          "sha256": "0d3efbb3354174a399a187cd32f775f8dab15a9b9360ccd3e48d7a2293cd9ac8",
+          "sha1": "aa605b5bd9ec9e06ed429d4cc95e531512c36939",
+          "md5": "8b55d1ffdc58caf6e32694290a499862"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-portal",
+          "version": {
+            "requires": "8.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "consentify-2.0.0.jar",
+          "url": "consentify-2.0.0.jar",
+          "size": 224098,
+          "sha512": "682816ff562b7250ab81d6441bb812ec0970482d5ec7a29545165f55c0cbceffe5b85655e607654c25fd81bbd3cd7498b9224d7733f53757f7af08e576d55517",
+          "sha256": "0d3efbb3354174a399a187cd32f775f8dab15a9b9360ccd3e48d7a2293cd9ac8",
+          "sha1": "aa605b5bd9ec9e06ed429d4cc95e531512c36939",
+          "md5": "8b55d1ffdc58caf6e32694290a499862"
+        }
+      ]
+    }
+  ]
+}

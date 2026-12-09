@@ -1,0 +1,6 @@
+build/
+.gradle/
+.enonic
+.idea/
+*.iml
+.DS_Store

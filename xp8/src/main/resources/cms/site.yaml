@@ -1,0 +1,4 @@
+kind: "Site"
+processors:
+  - name: "consentify"
+    order: 1000

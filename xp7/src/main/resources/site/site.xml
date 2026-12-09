@@ -1,0 +1,12 @@
+<site>
+  <form>
+    <input type="TextLine" name="publicToken">
+      <label>Public token</label>
+      <help-text>The public token of this site's domain. Copy it from the Consentify dashboard at https://www.consentify.app/dashboard?platform=enonic. A token belongs to one domain, so each site needs its own.</help-text>
+      <occurrences minimum="0" maximum="1"/>
+    </input>
+  </form>
+  <processors>
+    <response-processor name="consentify" order="1000"/>
+  </processors>
+</site>
